@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JUNEBUG JAM — A Cartoon Boss Battle</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&display=swap');
+    :root{--ink:#2b1d17;--cream:#fff3cb;--red:#b64b35;--gold:#efbe55}
+    *{box-sizing:border-box} body{margin:0;overflow:hidden;background:#17100d;color:var(--ink);font-family:'Special Elite',Georgia,serif}
+    canvas{display:block;width:100vw;height:100vh;image-rendering:auto}
+    #hud{position:fixed;left:0;right:0;top:0;height:88px;pointer-events:none;display:flex;justify-content:space-between;padding:14px 24px;text-shadow:0 2px #fff3cb}
+    #title{font-family:Rye,serif;font-size:20px;color:#f8e7af}.stage-tag{font-size:13px;margin-top:5px}.boss-name{font-family:Rye,serif;font-size:18px;text-align:right}.hpbox{width:220px;height:20px;border:4px solid var(--ink);border-radius:16px;background:#fff7dc;margin-top:8px;overflow:hidden}.hpfill{height:100%;width:100%;background:var(--red);transition:width .18s}.left-hud{display:flex;gap:12px}.portrait{width:54px;height:54px;border:4px solid var(--ink);border-radius:50%;background:#79b7a3;display:grid;place-items:center;font-size:34px}.bars{padding-top:2px}.lives{font-family:Rye,serif;margin-top:5px;color:#7d3029}
+    #help{position:fixed;right:18px;bottom:14px;pointer-events:none;background:rgba(255,243,203,.86);border:3px solid var(--ink);border-radius:10px;padding:8px 12px;font-size:12px}
+  </style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="hud"><div class="left-hud"><div class="portrait">★</div><div class="bars"><div id="title">JUNEBUG JAM</div><div class="stage-tag">THE GREENHOUSE ACT</div><div class="lives" id="lives">♥ ♥ ♥</div></div></div><div><div class="boss-name">BEA THE BEETLE</div><div class="hpbox"><div class="hpfill" id="hp"></div></div></div></div>
+<div id="help">MOVE WASD / ARROWS &nbsp;·&nbsp; AIM MOUSE &nbsp;·&nbsp; SHOOT X / CLICK &nbsp;·&nbsp; DASH SHIFT</div>
+<script src="game.js"></script>
+</body>
+</html>
